@@ -63,3 +63,4 @@ nav a{min-height:58px;display:grid;place-items:center;color:var(--soft);text-dec
 .txt{padding:14px 16px}.txt h3{margin:0 0 4px;font-size:21px}.souvenir{display:flex;align-items:center;justify-content:space-between}.souvenir p{margin:0}.txt .link{padding-left:0}
 .choices .yes{border:2px solid var(--good);color:var(--good)}.choices .no{border:2px solid var(--bad);color:var(--bad)}.card.quiz{min-height:0}
 @media(prefers-reduced-motion:no-preference){main.done::before{animation:roll 2.4s ease-out}@keyframes roll{from{-webkit-mask-position:-384px 0;mask-position:-384px 0}}}
+.toggle input[type=time]{width:auto;height:auto;margin:4px 0}a.btn{display:inline-flex;align-items:center;color:inherit;text-decoration:none}
